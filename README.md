@@ -1,6 +1,6 @@
-# Hi, I'm Jieer (`lmee`)
+# Hi, I'm Jieer
 
-Senior Android engineer focused on **Automotive Android**, **on-device voice & AI**, and **LLM Agent applications**.  
+Focused on **Automotive Android**, **on-device voice & AI**, and **LLM Agent applications**.  
 长期聚焦车载 Android、离线语音交互、端侧 AI 与大模型智能体应用，偏好把方案落到真实工程和代码里。
 
 ## Selected Projects
